@@ -55,10 +55,5 @@ The South Pole | Reverse Kabbalah | The root of the Dark tree. Where the fallen 
 
 <p><strong>Echoes kept on purpose:</strong> Dagmorrah (Gomorrah, and the fish god Dagon), Delivor (English “deliver”), Shorgath (gat, “winepress,” and Goliath’s city Gath).</p>
 <p><strong>Archdemon endings:</strong> Some are Hebrew-sounding (-oth, -ash, -ath, -it) and some European (-goth, -vor, -ok, -orrah). In-world, the mix can be read as the Fall twisting their language.</p>
-<h2>Open questions</h2>
-<ul>
-<li>[ ] Confirm the names and terms with a native Hebrew speaker or professional sensitivity reader, using the Pronunciation and Hebrew notes as the checklist.</li>
-<li>[ ] Which Archangels side with Moznael when the Light divides?</li>
-<li>[ ] What the Order’s records of past vessels reveal: book two material.</li>
-<li>[ ] Where Varek hides, and whether he returns as threat or ally in book two.</li>
+
 </ul></body></html>
